@@ -1,0 +1,1 @@
+This is my git learning, in this example I just create an empty repo on git hub and took it clone from the git hub, now I have a cloned repo in my local I don't need to set the remote url and other things etc.
